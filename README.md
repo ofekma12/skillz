@@ -25,7 +25,7 @@ Everything is in [`TutorialBot.cs`](TutorialBot.cs), and `DoTurn` runs on every 
 
 1. **Predict.** `DataOnIceberg` simulates every iceberg forward, turn by turn: who will own it and with how many penguins, considering all groups on the way, their speed and any siege.
 2. **Defend.** `Protection` and `ProtectionIcepital2` use the forecast to find icebergs that are about to fall and send only what is needed.
-3. **Attack.** `Attack2` looks for targets that can be captured and held. `FindBestSpeeds` searches recursively for a combination of sources and speeds that wins the target.
+3. **Attack.** `Attack2` looks for targets that can be captured and held. `CreateIcebergAttack` collects penguins from the icebergs closest to the target, one after another, until there are enough to capture it. `TheBestSpeed` decides how much to speed up each group.
 4. **Finish.** `DOOMSDAYattack2` checks whether a combined attack on the enemy Icepital would end the game.
 5. **Invest.** Penguins that are not needed go to upgrades, cloning or sieges.
 
