@@ -1,10 +1,23 @@
 # Skillz 2023 bot
 
-Our team's bot for **Skillz 2023**, an Israeli coding competition for high school students. Each team writes a C# bot that plays a real-time strategy game against the bots of other teams. Written by a team of three.
+**First place in Israel, Skillz 2023.** Written by a team of five high school students.
+
+## The competition
+
+Skillz is an Israeli coding competition for high school students. You don't play the game yourself: each team writes a program (a bot) that plays for it, and the bots of different teams play against each other. Once a match starts nobody can step in, so the team whose code makes better decisions wins.
 
 ## The game
 
-Two players fight over icebergs. Each iceberg produces penguins, and you send groups of penguins to capture neutral or enemy icebergs. You can also upgrade icebergs, accelerate groups that are already moving, clone penguins and put an iceberg under siege. You win by capturing the opponent's main iceberg (the "Icepital"). On each turn the bot gets the game state and has a limited time to respond.
+The 2023 game was a strategy game about penguins and icebergs, for two players.
+
+**The goal:** capture the opponent's main iceberg, the "Icepital", before they capture yours.
+
+- **Icebergs produce penguins.** The higher an iceberg's level, the more penguins it adds every turn.
+- **Penguins are both your army and your money.** You send them to capture icebergs or to defend your own, and you also pay with them for upgrades.
+- **Moving takes time.** A group needs several turns to arrive. You can speed it up, but every speed-up loses some of the penguins.
+- **Special moves.** You can send penguins to the "Cloneberg" to multiply them, or put an enemy iceberg under siege so that sending penguins out of it costs more.
+
+Every turn the bot gets the state of the board and has a limited time to decide what each iceberg does. The hard part is balance: penguins you send to attack are not there to defend, and penguins you spend on upgrades only pay off later.
 
 ## How the bot thinks
 
